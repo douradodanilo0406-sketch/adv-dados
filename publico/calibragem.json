@@ -1,5 +1,5 @@
 {
- "gerado_em": "27/11/2026 19:24",
+ "gerado_em": "30/11/2026 23:13",
  "itens": [
   {
    "id": "laranja",
@@ -28,7 +28,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-25): LARANJA PERA"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): LARANJA PERA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -80,7 +80,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-25): LIMÃO TAITI"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): LIMÃO TAITI"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -132,7 +132,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-25): BANANA NANICA, BANANA PRATA MG, BANANA PRATA SP"
+     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): BANANA NANICA, BANANA PRATA MG, BANANA PRATA SP"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -169,7 +169,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-11-25)"
+     "detalhe": "fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-11-30)"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -215,7 +215,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "10 produto(s) no histórico; 19 linha(s) no último boletim (2026-11-25): MANGA BOURBON, MANGA ESPADA, MANGA HADEM, MANGA LOLITA, MANGA OURO, MANGA PALMER, MANGA ROSA, MANGA SHELLY, MANGA TOMMY ATCKINS, MANGA VAN DICK"
+     "detalhe": "10 produto(s) no histórico; 16 linha(s) no último boletim (2026-11-30): MANGA BOURBON, MANGA ESPADA, MANGA HADEM, MANGA LOLITA, MANGA PALMER, MANGA ROSA, MANGA TOMMY ATCKINS, MANGA VAN DICK"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -266,7 +266,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 2 linha(s) no último boletim (2026-11-25): UVA NIÁGARA"
+     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): UVA ITÁLIA, UVA NIÁGARA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -319,7 +319,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-25): MELÃO AMARELO"
+     "detalhe": "1 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): MELÃO AMARELO"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -370,7 +370,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-25): ABACAXI PÉROLA"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): ABACAXI HAVAÍ, ABACAXI PÉROLA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -421,7 +421,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-25): MAMÃO FORMOSA, MAMÃO HAVAÍ"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MAMÃO FORMOSA, MAMÃO HAVAÍ"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -470,7 +470,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-25): MAÇÃ FUJI, MAÇÃ GALA"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MAÇÃ FUJI, MAÇÃ GALA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -521,7 +521,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-25): MEXERICA RIO, TANGERINA MURCOTE"
+     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MEXERICA RIO, TANGERINA MURCOTE"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -575,7 +575,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-25): GOIABA BRANCA, GOIABA VERMELHA"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): GOIABA BRANCA, GOIABA VERMELHA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -627,7 +627,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-25): MARACUJÁ AZEDO"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): MARACUJÁ AZEDO"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -675,7 +675,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-25): ABACATE BREDA, ABACATE MARGARIDA"
+     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): ABACATE BREDA, ABACATE MARGARIDA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -721,7 +721,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-25): MELANCIA"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): MELANCIA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
