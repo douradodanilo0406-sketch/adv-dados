@@ -1,24 +1,24 @@
 # Calibragem do robô — 9 de 15 itens sem pendência
 
-Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Este arquivo é refeito a cada coleta.
+Gerado em 03/12/2026 12:24. Catálogo: `config/itens.json` (15 itens ativos). Este arquivo é refeito a cada coleta.
 
 | Item | Status | O que o app mostra neste mês |
 | :--- | :---: | :--- |
-| Laranja | ok | barato · Costuma subir 50% até jan · Entressafra começa em dez |
-| Limão | ok | normal · Costuma cair 14% até fev |
+| Laranja | ok | barato · Costuma subir 61% até jan · Em entressafra |
+| Limão | ok | barato · Costuma cair 13% até mar (baixa confiança: preço repetido pela Conab) |
 | Banana | ok | normal · Preço costuma ficar estável nos próximos meses |
 | Caqui | ok | Sem cotação diária na CEASA-RJ · Em entressafra |
-| Manga | ok | barato · Costuma subir 31% até fev · Em safra |
-| Uva | ok | normal · Costuma subir 15% até jan (baixa confiança: preço repetido pela Conab) · Em entressafra |
-| Melão | **atenção** | normal · Costuma cair 21% até dez |
-| Abacaxi | ok | barato · Costuma subir 68% até jan · Em safra |
-| Mamão | **atenção** | normal · Costuma subir 21% até fev |
+| Manga | ok | barato · Costuma subir 79% até mar · Em safra |
+| Uva | ok | normal · Costuma subir 14% até jan (baixa confiança: preço repetido pela Conab) · Em entressafra |
+| Melão | **atenção** | barato · Costuma subir 37% até mar |
+| Abacaxi | ok | barato · Costuma subir 78% até jan · Em safra |
+| Mamão | **atenção** | normal · Costuma subir 22% até mar |
 | Maçã | ok | normal · Preço costuma ficar estável nos próximos meses · Em entressafra |
 | Tangerina | ok | normal · Preço costuma ficar estável nos próximos meses (baixa confiança: preço repetido pela Conab) · Em entressafra |
-| Goiaba | **atenção** | normal · Preço costuma ficar estável nos próximos meses |
-| Maracujá | **atenção** | normal · Costuma subir 33% até dez |
-| Abacate | **atenção** | muito caro · Costuma subir 23% até dez |
-| Melancia | **atenção** | normal · Costuma subir 34% até fev (baixa confiança: preço repetido pela Conab) |
+| Goiaba | **atenção** | normal · Costuma cair 13% até mar |
+| Maracujá | **atenção** | caro · Costuma cair 28% até mar |
+| Abacate | **atenção** | muito caro · Costuma cair 51% até fev |
+| Melancia | **atenção** | barato · Costuma subir 47% até fev (baixa confiança: preço repetido pela Conab) |
 
 ## Laranja — ok
 
@@ -26,7 +26,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['mai', 'jun', 'jul', 'ago', 'set', 'out'], entressafra ['dez', 'jan', 'fev', 'mar']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em jan, mais barato em ago
-- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): LARANJA PERA
+- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): LARANJA PERA
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -36%, Campinas -12%
 - [x] IBGE/PAM: produção encontrada: 16.562.775 t
 - [x] Comex Stat: exportação encontrada: 458 t no ano
@@ -39,7 +39,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['jan', 'fev', 'mar', 'abr'], entressafra ['mai', 'jun', 'jul', 'ago', 'set', 'out']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em set, mais barato em abr
-- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): LIMÃO TAITI
+- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): LIMÃO TAITI
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -30%, Campinas -7%
 - [x] IBGE/PAM: produção encontrada: 1.855.085 t
 - [x] Comex Stat: exportação encontrada: 203.703 t no ano
@@ -52,7 +52,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['jan', 'fev', 'mar', 'abr', 'mai'], entressafra ['jun', 'jul', 'ago']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em set, mais barato em jun
-- [x] CEAGESP: produto encontrado no boletim: 3 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): BANANA NANICA, BANANA PRATA MG, BANANA PRATA SP
+- [x] CEAGESP: produto encontrado no boletim: 3 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): BANANA NANICA, BANANA PRATA MG, BANANA PRATA SP
 - [x] Diferença entre praças dentro do esperado (< 45%): SP +40%, Campinas +42%
 - [x] IBGE/PAM: produção encontrada: 7.288.960 t
 - [x] Comex Stat: exportação encontrada: 80.107 t no ano
@@ -62,7 +62,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 ## Caqui — ok
 
 - [x] Calendário de safra: Cepea/Conab: pico ['jan', 'fev', 'mar', 'abr', 'mai'], entressafra ['jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
-- [x] CEAGESP: produto encontrado no boletim: fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-11-30)
+- [x] CEAGESP: produto encontrado no boletim: fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-12-02)
 - [x] IBGE/PAM: produção encontrada: 164.625 t
 - [x] Comex Stat: exportação encontrada: 898 t no ano
 - Nota: A Conab não cota este item: sem comparação entre praças, só CEAGESP.
@@ -73,7 +73,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['out', 'nov', 'dez', 'jan', 'fev'], entressafra ['mai', 'jun', 'jul', 'ago']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em jun, mais barato em jan
-- [x] CEAGESP: produto encontrado no boletim: 10 produto(s) no histórico; 16 linha(s) no último boletim (2026-11-30): MANGA BOURBON, MANGA ESPADA, MANGA HADEM, MANGA LOLITA, MANGA PALMER, MANGA ROSA, MANGA TOMMY ATCKINS, MANGA VAN DICK
+- [x] CEAGESP: produto encontrado no boletim: 11 produto(s) no histórico; 16 linha(s) no último boletim (2026-12-02): MANGA BOURBON, MANGA COQUINHO, MANGA ESPADA, MANGA HADEM, MANGA LOLITA, MANGA OURO, MANGA PALMER, MANGA TOMMY ATCKINS
 - [x] Diferença entre praças dentro do esperado (< 45%): SP +16%, Campinas +5%
 - [x] IBGE/PAM: produção encontrada: 1.905.559 t
 - [x] Comex Stat: exportação encontrada: 290.842 t no ano
@@ -85,7 +85,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['jan', 'fev', 'mar'], entressafra ['abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em jan, mais barato em ago
-- [x] CEAGESP: produto encontrado no boletim: 3 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): UVA ITÁLIA, UVA NIÁGARA
+- [x] CEAGESP: produto encontrado no boletim: 3 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-02): UVA ITÁLIA, UVA NIÁGARA
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -16%, Campinas -9%
 - [x] IBGE/PAM: produção encontrada: 2.197.707 t
 - [x] Comex Stat: exportação encontrada: 62.166 t no ano
@@ -99,7 +99,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['ago', 'set', 'out', 'nov', 'dez', 'jan'], entressafra ['fev', 'mar', 'abr', 'mai', 'jun']
 - [ ] Preço confirma o calendário (mais caro na entressafra): mais caro em set, mais barato em jun — fora da entressafra: o app esconde o texto de safra e mostra 'padrão em investigação'
-- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): MELÃO AMARELO
+- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-02): MELÃO AMARELO
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -14%, Campinas +4%
 - [x] IBGE/PAM: produção encontrada: 705.848 t
 - [x] Comex Stat: exportação encontrada: 283.359 t no ano
@@ -111,7 +111,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['out', 'nov', 'dez', 'jan'], entressafra ['fev', 'mar', 'abr', 'mai']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em jan, mais barato em dez
-- [x] CEAGESP: produto encontrado no boletim: 2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): ABACAXI HAVAÍ, ABACAXI PÉROLA
+- [x] CEAGESP: produto encontrado no boletim: 2 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): ABACAXI PÉROLA
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -10%, Campinas -20%
 - [x] IBGE/PAM: produção encontrada: 1.596.703 t
 - [x] Comex Stat: exportação encontrada: 3.422 t no ano
@@ -123,7 +123,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['set', 'out', 'nov', 'dez', 'jan', 'fev', 'mar'], entressafra ['jun', 'jul', 'ago']
 - [ ] Preço confirma o calendário (mais caro na entressafra): mais caro em mar, mais barato em jan — fora da entressafra: o app esconde o texto de safra e mostra 'padrão em investigação'
-- [x] CEAGESP: produto encontrado no boletim: 2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MAMÃO FORMOSA, MAMÃO HAVAÍ
+- [x] CEAGESP: produto encontrado no boletim: 2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): MAMÃO FORMOSA, MAMÃO HAVAÍ
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -21%, Campinas -18%
 - [x] IBGE/PAM: produção encontrada: 1.158.987 t
 - [x] Comex Stat: exportação encontrada: 55.163 t no ano
@@ -134,7 +134,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['fev', 'mar', 'abr', 'mai'], entressafra ['out', 'nov', 'dez', 'jan']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em jan, mais barato em jul
-- [x] CEAGESP: produto encontrado no boletim: 2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MAÇÃ FUJI, MAÇÃ GALA
+- [x] CEAGESP: produto encontrado no boletim: 2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): MAÇÃ FUJI, MAÇÃ GALA
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -3%, Campinas +11%
 - [x] IBGE/PAM: produção encontrada: 1.146.297 t
 - [x] Comex Stat: exportação encontrada: 13.793 t no ano
@@ -146,7 +146,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: Cepea/Conab: pico ['mai', 'jun', 'jul', 'ago'], entressafra ['set', 'out', 'nov', 'dez', 'jan', 'fev', 'mar', 'abr']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em abr, mais barato em jun
-- [x] CEAGESP: produto encontrado no boletim: 3 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MEXERICA RIO, TANGERINA MURCOTE
+- [x] CEAGESP: produto encontrado no boletim: 3 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): MEXERICA RIO, TANGERINA MURCOTE
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -28%, Campinas -33%
 - [x] IBGE/PAM: produção encontrada: 1.031.851 t
 - [x] Comex Stat: exportação encontrada: 143 t no ano
@@ -161,7 +161,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: CEAGESP — volume de entrada 2023–2025: pico ['jan', 'fev', 'mar', 'abr'], entressafra ['jun', 'jul']
 - [x] Preço confirma o calendário (mais caro na entressafra): mais caro em jun, mais barato em set
-- [x] CEAGESP: produto encontrado no boletim: 2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): GOIABA BRANCA, GOIABA VERMELHA
+- [x] CEAGESP: produto encontrado no boletim: 2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): GOIABA BRANCA, GOIABA VERMELHA
 - [ ] Diferença entre praças dentro do esperado (< 45%): SP -48%, Campinas -35%
 - [x] IBGE/PAM: produção encontrada: 604.455 t
 - [x] Comex Stat: exportação encontrada: 1.082 t no ano
@@ -174,7 +174,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: CEAGESP — volume de entrada 2023–2025: pico ['set', 'out'], entressafra ['mai', 'dez']
 - [ ] Preço confirma o calendário (mais caro na entressafra): mais caro em set, mais barato em jul — fora da entressafra: o app esconde o texto de safra e mostra 'padrão em investigação'
-- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): MARACUJÁ AZEDO
+- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): MARACUJÁ AZEDO
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -14%, Campinas -1%
 - [x] IBGE/PAM: produção encontrada: 864.518 t
 - Nota: Conab RJ: preço quase parado na Conab nos últimos 28 dias
@@ -187,7 +187,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: CEAGESP — volume de entrada 2023–2025: pico ['ago', 'set', 'out', 'nov'], entressafra ['fev', 'mar', 'abr', 'mai']
 - [ ] Preço confirma o calendário (mais caro na entressafra): mais caro em dez, mais barato em jun — fora da entressafra: o app esconde o texto de safra e mostra 'padrão em investigação'
-- [x] CEAGESP: produto encontrado no boletim: 3 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): ABACATE BREDA, ABACATE MARGARIDA
+- [x] CEAGESP: produto encontrado no boletim: 3 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-02): ABACATE BREDA, ABACATE MARGARIDA
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -11%, Campinas +0%
 - [x] IBGE/PAM: produção encontrada: 503.627 t
 - Nota: No CEAGESP e fora do mapeamento (de propósito ou não): ABACATE AVOCADO/HASS/FUERTE
@@ -198,7 +198,7 @@ Gerado em 30/11/2026 23:13. Catálogo: `config/itens.json` (15 itens ativos). Es
 - [x] Base anual: 12 meses de preço na CEASA-RJ: 12 meses no ano-base 2025
 - [x] Calendário de safra: CEAGESP — volume de entrada 2023–2025: pico ['out', 'nov', 'dez'], entressafra ['mai', 'jun', 'jul']
 - [ ] Preço confirma o calendário (mais caro na entressafra): mais caro em fev, mais barato em jan — fora da entressafra: o app esconde o texto de safra e mostra 'padrão em investigação'
-- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): MELANCIA
+- [x] CEAGESP: produto encontrado no boletim: 1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): MELANCIA
 - [x] Diferença entre praças dentro do esperado (< 45%): SP -35%, Campinas -13%
 - [x] IBGE/PAM: produção encontrada: 2.251.431 t
 - [x] Comex Stat: exportação encontrada: 185.554 t no ano

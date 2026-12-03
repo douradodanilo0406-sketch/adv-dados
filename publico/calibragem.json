@@ -1,5 +1,5 @@
 {
- "gerado_em": "30/11/2026 23:13",
+ "gerado_em": "03/12/2026 12:24",
  "itens": [
   {
    "id": "laranja",
@@ -28,7 +28,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): LARANJA PERA"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): LARANJA PERA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -50,7 +50,7 @@
     "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "No CEAGESP e fora do mapeamento (de propósito ou não): LARANJA BAIA, LARANJA LIMA, LARANJA SELETA, LARANJA VALÊNCIA"
    ],
-   "app_mes_atual": "barato · Costuma subir 50% até jan · Entressafra começa em dez",
+   "app_mes_atual": "barato · Costuma subir 61% até jan · Em entressafra",
    "status": "ok"
   },
   {
@@ -80,7 +80,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): LIMÃO TAITI"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): LIMÃO TAITI"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -102,7 +102,7 @@
     "Preço repetido o mês inteiro em mar (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): LIMÃO ROSA, LIMÃO SICILIANO"
    ],
-   "app_mes_atual": "normal · Costuma cair 14% até fev",
+   "app_mes_atual": "barato · Costuma cair 13% até mar (baixa confiança: preço repetido pela Conab)",
    "status": "ok"
   },
   {
@@ -132,7 +132,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): BANANA NANICA, BANANA PRATA MG, BANANA PRATA SP"
+     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): BANANA NANICA, BANANA PRATA MG, BANANA PRATA SP"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -169,7 +169,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-11-30)"
+     "detalhe": "fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-12-02)"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -215,7 +215,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "10 produto(s) no histórico; 16 linha(s) no último boletim (2026-11-30): MANGA BOURBON, MANGA ESPADA, MANGA HADEM, MANGA LOLITA, MANGA PALMER, MANGA ROSA, MANGA TOMMY ATCKINS, MANGA VAN DICK"
+     "detalhe": "11 produto(s) no histórico; 16 linha(s) no último boletim (2026-12-02): MANGA BOURBON, MANGA COQUINHO, MANGA ESPADA, MANGA HADEM, MANGA LOLITA, MANGA OURO, MANGA PALMER, MANGA TOMMY ATCKINS"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -236,7 +236,7 @@
    "notas": [
     "Conab Campinas: preço quase parado na Conab nos últimos 28 dias"
    ],
-   "app_mes_atual": "barato · Costuma subir 31% até fev · Em safra",
+   "app_mes_atual": "barato · Costuma subir 79% até mar · Em safra",
    "status": "ok"
   },
   {
@@ -266,7 +266,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): UVA ITÁLIA, UVA NIÁGARA"
+     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-02): UVA ITÁLIA, UVA NIÁGARA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -289,7 +289,7 @@
     "Preço repetido o mês inteiro em jun, nov, dez (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): UVA ARRA 15, UVA ARRA CHERRY CRUSH, UVA BENITAKA, UVA BRASIL, UVA CLARA SEM SEMENTE, UVA CRIMSON, UVA ISIS, UVA MELODIA, UVA MOSCATO, UVA NACIONAL, UVA PRETA COM SEMENTE, UVA PRETA SEM SEMENTE, UVA RED GLOBE, UVA THOMPSON, UVA VERMELHA SEM SEMENTE, UVA VITÓRIA"
    ],
-   "app_mes_atual": "normal · Costuma subir 15% até jan (baixa confiança: preço repetido pela Conab) · Em entressafra",
+   "app_mes_atual": "normal · Costuma subir 14% até jan (baixa confiança: preço repetido pela Conab) · Em entressafra",
    "status": "ok"
   },
   {
@@ -319,7 +319,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): MELÃO AMARELO"
+     "detalhe": "1 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-02): MELÃO AMARELO"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -340,7 +340,7 @@
    "notas": [
     "No CEAGESP e fora do mapeamento (de propósito ou não): MELÃO GÁLIA, MELÃO ORANGE, MELÃO PELE DE SAPO, MELÃO POLPA BRANCA \"MATISSE\""
    ],
-   "app_mes_atual": "normal · Costuma cair 21% até dez",
+   "app_mes_atual": "barato · Costuma subir 37% até mar",
    "status": "atenção"
   },
   {
@@ -370,7 +370,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): ABACAXI HAVAÍ, ABACAXI PÉROLA"
+     "detalhe": "2 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): ABACAXI PÉROLA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -391,7 +391,7 @@
    "notas": [
     "Conab Campinas: preço quase parado na Conab nos últimos 28 dias"
    ],
-   "app_mes_atual": "barato · Costuma subir 68% até jan · Em safra",
+   "app_mes_atual": "barato · Costuma subir 78% até jan · Em safra",
    "status": "ok"
   },
   {
@@ -421,7 +421,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MAMÃO FORMOSA, MAMÃO HAVAÍ"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): MAMÃO FORMOSA, MAMÃO HAVAÍ"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -440,7 +440,7 @@
     }
    ],
    "notas": [],
-   "app_mes_atual": "normal · Costuma subir 21% até fev",
+   "app_mes_atual": "normal · Costuma subir 22% até mar",
    "status": "atenção"
   },
   {
@@ -470,7 +470,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MAÇÃ FUJI, MAÇÃ GALA"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): MAÇÃ FUJI, MAÇÃ GALA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -521,7 +521,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): MEXERICA RIO, TANGERINA MURCOTE"
+     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): MEXERICA RIO, TANGERINA MURCOTE"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -575,7 +575,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-11-30): GOIABA BRANCA, GOIABA VERMELHA"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-02): GOIABA BRANCA, GOIABA VERMELHA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -597,7 +597,7 @@
     "Conab RJ: preço quase parado na Conab nos últimos 28 dias",
     "Preço repetido o mês inteiro em jun (baixa confiança nesses meses)"
    ],
-   "app_mes_atual": "normal · Preço costuma ficar estável nos próximos meses",
+   "app_mes_atual": "normal · Costuma cair 13% até mar",
    "status": "atenção"
   },
   {
@@ -627,7 +627,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): MARACUJÁ AZEDO"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): MARACUJÁ AZEDO"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -645,7 +645,7 @@
     "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "No CEAGESP e fora do mapeamento (de propósito ou não): MARACUJÁ DOCE"
    ],
-   "app_mes_atual": "normal · Costuma subir 33% até dez",
+   "app_mes_atual": "caro · Costuma cair 28% até mar",
    "status": "atenção"
   },
   {
@@ -675,7 +675,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-11-30): ABACATE BREDA, ABACATE MARGARIDA"
+     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-02): ABACATE BREDA, ABACATE MARGARIDA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -691,7 +691,7 @@
    "notas": [
     "No CEAGESP e fora do mapeamento (de propósito ou não): ABACATE AVOCADO/HASS/FUERTE"
    ],
-   "app_mes_atual": "muito caro · Costuma subir 23% até dez",
+   "app_mes_atual": "muito caro · Costuma cair 51% até fev",
    "status": "atenção"
   },
   {
@@ -721,7 +721,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-11-30): MELANCIA"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-02): MELANCIA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
@@ -744,7 +744,7 @@
     "Preço repetido o mês inteiro em nov, dez (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): MELANCIA BABY"
    ],
-   "app_mes_atual": "normal · Costuma subir 34% até fev (baixa confiança: preço repetido pela Conab)",
+   "app_mes_atual": "barato · Costuma subir 47% até fev (baixa confiança: preço repetido pela Conab)",
    "status": "atenção"
   }
  ]
