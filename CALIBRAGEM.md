@@ -1,6 +1,6 @@
 # Calibragem do robô — 9 de 15 itens sem pendência
 
-Gerado em 03/12/2026 12:24. Catálogo: `config/itens.json` (15 itens ativos). Este arquivo é refeito a cada coleta.
+Gerado em 04/12/2026 18:51. Catálogo: `config/itens.json` (15 itens ativos). Este arquivo é refeito a cada coleta.
 
 | Item | Status | O que o app mostra neste mês |
 | :--- | :---: | :--- |
