@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-04T15:51:24-03:00",
+ "versao": "2026-12-07T20:41:11-03:00",
  "fontes": {
   "prohort": {
    "status": "ok",
@@ -7,7 +7,7 @@
   },
   "ceagesp": {
    "status": "ok",
-   "dados_ate": "2026-12-02"
+   "dados_ate": "2026-12-07"
   },
   "base_anual": {
    "status": "ok",
