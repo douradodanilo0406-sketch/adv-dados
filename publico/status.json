@@ -1,13 +1,14 @@
 {
- "versao": "2026-12-21T16:43:25-03:00",
+ "versao": "2026-12-23T14:06:41-03:00",
  "fontes": {
   "prohort": {
-   "status": "ok",
+   "status": "falhou",
+   "obs": "HTTPSConnectionPool(host='portaldeinformacoes.conab.gov.br', port=443): Max retries exceeded with url: /downloads/arquivos/ProhortDiario.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='porta",
    "dados_ate": "2026-11-04"
   },
   "ceagesp": {
    "status": "ok",
-   "dados_ate": "2026-12-18"
+   "dados_ate": "2026-12-21"
   },
   "base_anual": {
    "status": "ok",
