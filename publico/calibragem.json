@@ -1,5 +1,5 @@
 {
- "gerado_em": "23/12/2026 17:14",
+ "gerado_em": "25/12/2026 17:09",
  "itens": [
   {
    "id": "laranja",
@@ -8,7 +8,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "LARANJA PERA: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "LARANJA PERA: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -28,12 +28,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-21): LARANJA PERA"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-23): LARANJA PERA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -36%, Campinas -12%"
+     "detalhe": "SP -28%, Campinas -10%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -60,7 +60,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "LIMAO TAHITI: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "LIMAO TAHITI: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -80,12 +80,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-21): LIMÃO TAITI"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-23): LIMÃO TAITI"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
-     "ok": true,
-     "detalhe": "SP -30%, Campinas -7%"
+     "ok": false,
+     "detalhe": "SP -24%, Campinas +57%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -103,7 +103,7 @@
     "No CEAGESP e fora do mapeamento (de propósito ou não): LIMÃO ROSA, LIMÃO SICILIANO"
    ],
    "app_mes_atual": "barato · Costuma cair 13% até mar (baixa confiança: preço repetido pela Conab)",
-   "status": "ok"
+   "status": "atenção"
   },
   {
    "id": "banana",
@@ -112,7 +112,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "BANANA PRATA: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "BANANA PRATA: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -132,12 +132,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-21): BANANA NANICA, BANANA PRATA SP"
+     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-23): BANANA NANICA, BANANA PRATA SP"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP +40%, Campinas +42%"
+     "detalhe": "SP +15%, Campinas +14%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -151,6 +151,7 @@
     }
    ],
    "notas": [
+    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "Preço repetido o mês inteiro em jun (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): BANANA MAÇÃ, BANANA OURO VERDE, BANANA TERRA"
    ],
@@ -169,7 +170,7 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-12-21)"
+     "detalhe": "fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-12-23)"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -195,7 +196,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "MANGA: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "MANGA: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -215,12 +216,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "12 produto(s) no histórico; 17 linha(s) no último boletim (2026-12-21): MANGA BOURBON, MANGA COQUINHO, MANGA HADEM, MANGA LOLITA, MANGA PALMER, MANGA ROSA, MANGA SHELLY, MANGA TOMMY ATCKINS, MANGA VAN DICK"
+     "detalhe": "12 produto(s) no histórico; 15 linha(s) no último boletim (2026-12-23): MANGA BOURBON, MANGA COQUINHO, MANGA HADEM, MANGA LOLITA, MANGA PALMER, MANGA ROSA, MANGA TOMMY ATCKINS"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP +16%, Campinas +5%"
+     "detalhe": "SP -3%, Campinas -6%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -233,9 +234,7 @@
      "detalhe": "290.842 t no ano"
     }
    ],
-   "notas": [
-    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias"
-   ],
+   "notas": [],
    "app_mes_atual": "barato · Costuma subir 79% até mar · Em safra",
    "status": "ok"
   },
@@ -246,7 +245,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "UVA ITALIA: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "UVA ITALIA: RJ 75 dias, SP 42 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -266,12 +265,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-21): UVA ITÁLIA, UVA NIÁGARA"
+     "detalhe": "3 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-23): UVA ITÁLIA, UVA NIÁGARA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -16%, Campinas -9%"
+     "detalhe": "SP -10%, Campinas -11%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -285,7 +284,7 @@
     }
    ],
    "notas": [
-    "Conab RJ: preço quase parado na Conab nos últimos 28 dias",
+    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "Preço repetido o mês inteiro em jun, nov, dez (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): UVA ARRA 15, UVA ARRA CHERRY CRUSH, UVA BENITAKA, UVA BRASIL, UVA CLARA SEM SEMENTE, UVA CRIMSON, UVA ISIS, UVA MELODIA, UVA MOSCATO, UVA NACIONAL, UVA PRETA COM SEMENTE, UVA PRETA SEM SEMENTE, UVA RED GLOBE, UVA THOMPSON, UVA VERMELHA SEM SEMENTE, UVA VITÓRIA"
    ],
@@ -299,7 +298,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "MELAO AMARELO: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "MELAO AMARELO: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -319,12 +318,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-21): MELÃO AMARELO"
+     "detalhe": "1 produto(s) no histórico; 4 linha(s) no último boletim (2026-12-23): MELÃO AMARELO"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -14%, Campinas +4%"
+     "detalhe": "SP -8%, Campinas -2%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -338,6 +337,7 @@
     }
    ],
    "notas": [
+    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "No CEAGESP e fora do mapeamento (de propósito ou não): MELÃO GÁLIA, MELÃO ORANGE, MELÃO PELE DE SAPO, MELÃO POLPA BRANCA \"MATISSE\""
    ],
    "app_mes_atual": "barato · Costuma subir 37% até mar",
@@ -350,7 +350,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "ABACAXI: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "ABACAXI: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -370,12 +370,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-21): ABACAXI HAVAÍ, ABACAXI PÉROLA"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-23): ABACAXI HAVAÍ, ABACAXI PÉROLA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -10%, Campinas -20%"
+     "detalhe": "SP +12%, Campinas -24%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -389,7 +389,7 @@
     }
    ],
    "notas": [
-    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias"
+    "Conab RJ: preço quase parado na Conab nos últimos 28 dias"
    ],
    "app_mes_atual": "barato · Costuma subir 78% até jan · Em safra",
    "status": "ok"
@@ -401,7 +401,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "MAMAO FORMOSA: RJ 75 dias, SP 45 dias, Campinas 51 dias"
+     "detalhe": "MAMAO FORMOSA: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -421,12 +421,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-21): MAMÃO FORMOSA, MAMÃO HAVAÍ"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-23): MAMÃO FORMOSA, MAMÃO HAVAÍ"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -21%, Campinas -18%"
+     "detalhe": "SP -12%, Campinas -18%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -450,7 +450,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "MACA: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "MACA: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -470,12 +470,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-21): MAÇÃ FUJI, MAÇÃ GALA"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-23): MAÇÃ FUJI, MAÇÃ GALA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -3%, Campinas +11%"
+     "detalhe": "SP -1%, Campinas +16%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -489,7 +489,8 @@
     }
    ],
    "notas": [
-    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias"
+    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
+    "No CEAGESP e fora do mapeamento (de propósito ou não): MAÇÃ EVA"
    ],
    "app_mes_atual": "normal · Preço costuma ficar estável nos próximos meses · Em entressafra",
    "status": "ok"
@@ -501,7 +502,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "TANGERINA: RJ 75 dias, SP 46 dias, Campinas 50 dias"
+     "detalhe": "TANGERINA: RJ 75 dias, SP 43 dias, Campinas 40 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -521,12 +522,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-21): MEXERICA RIO, TANGERINA MURCOTE"
+     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-23): MEXERICA RIO, TANGERINA MURCOTE"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
-     "ok": true,
-     "detalhe": "SP -28%, Campinas -33%"
+     "ok": false,
+     "detalhe": "SP -68%, Campinas -62%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -546,7 +547,7 @@
     "No CEAGESP e fora do mapeamento (de propósito ou não): TANGERINA DECOPOM, TANGERINA NACIONAL, TANGERINA OLE"
    ],
    "app_mes_atual": "normal · Preço costuma ficar estável nos próximos meses (baixa confiança: preço repetido pela Conab) · Em entressafra",
-   "status": "ok"
+   "status": "atenção"
   },
   {
    "id": "goiaba",
@@ -555,7 +556,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "GOIABA: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "GOIABA: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -575,12 +576,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-21): GOIABA BRANCA, GOIABA VERMELHA"
+     "detalhe": "2 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-23): GOIABA BRANCA, GOIABA VERMELHA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": false,
-     "detalhe": "SP -48%, Campinas -35%"
+     "detalhe": "SP -52%, Campinas -43%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -594,7 +595,7 @@
     }
    ],
    "notas": [
-    "Conab RJ: preço quase parado na Conab nos últimos 28 dias",
+    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "Preço repetido o mês inteiro em jun (baixa confiança nesses meses)"
    ],
    "app_mes_atual": "normal · Costuma cair 13% até mar",
@@ -607,7 +608,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "MARACUJA AZEDO: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "MARACUJA AZEDO: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -627,12 +628,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-21): MARACUJÁ AZEDO"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-23): MARACUJÁ AZEDO"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -14%, Campinas -1%"
+     "detalhe": "SP -1%, Campinas -1%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -641,8 +642,6 @@
     }
    ],
    "notas": [
-    "Conab RJ: preço quase parado na Conab nos últimos 28 dias",
-    "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "No CEAGESP e fora do mapeamento (de propósito ou não): MARACUJÁ DOCE"
    ],
    "app_mes_atual": "caro · Costuma cair 28% até mar",
@@ -655,7 +654,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "ABACATE: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "ABACATE: RJ 75 dias, SP 43 dias, Campinas 39 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -675,12 +674,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-21): ABACATE BREDA, ABACATE GEADA, ABACATE MARGARIDA"
+     "detalhe": "3 produto(s) no histórico; 6 linha(s) no último boletim (2026-12-23): ABACATE BREDA, ABACATE GEADA, ABACATE MARGARIDA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -11%, Campinas +0%"
+     "detalhe": "SP +29%, Campinas +7%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -701,7 +700,7 @@
     {
      "nome": "Conab: preço da variedade de referência",
      "ok": true,
-     "detalhe": "MELANCIA: RJ 75 dias, SP 46 dias, Campinas 51 dias"
+     "detalhe": "MELANCIA: RJ 75 dias, SP 43 dias, Campinas 47 dias"
     },
     {
      "nome": "Base anual: 12 meses de preço na CEASA-RJ",
@@ -721,12 +720,12 @@
     {
      "nome": "CEAGESP: produto encontrado no boletim",
      "ok": true,
-     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-21): MELANCIA"
+     "detalhe": "1 produto(s) no histórico; 3 linha(s) no último boletim (2026-12-23): MELANCIA"
     },
     {
      "nome": "Diferença entre praças dentro do esperado (< 45%)",
      "ok": true,
-     "detalhe": "SP -35%, Campinas -13%"
+     "detalhe": "SP -39%, Campinas -10%"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
