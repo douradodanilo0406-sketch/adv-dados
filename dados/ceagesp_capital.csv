@@ -4151,3 +4151,207 @@ data,grupo,produto,classificacao,unidade,menor,comum,maior,quilo_embalagem,fruta
 2026-12-23,FRUTAS,UVA VERMELHA SEM SEMENTE,-,KG,23.78,26.55,28.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
 2026-12-23,FRUTAS,UVA VITÓRIA,A,KG,16.52,17.42,18.28,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
 2026-12-23,FRUTAS,UVA VITÓRIA,B,KG,13.81,14.62,15.42,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACATE AVOCADO/HASS/FUERTE,A,KG,17.79,18.89,19.98,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACATE BREDA,BOCA 08 A 11,KG,7.15,7.61,8.07,1.0,Abacate,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACATE BREDA,BOCA 12 A 15,KG,6.2,6.65,7.11,1.0,Abacate,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACATE GEADA,BOCA 08 A 11,KG,4.27,4.55,4.77,1.0,Abacate,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACATE GEADA,BOCA 12 A 15,KG,3.41,3.59,3.78,1.0,Abacate,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACATE MARGARIDA,BOCA 08 A 11,KG,4.7,5.11,5.53,1.0,Abacate,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACATE MARGARIDA,BOCA 12 A 15,KG,3.74,4.21,4.69,1.0,Abacate,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACAXI HAVAÍ,08 FRUTOS,UN,8.0,8.57,9.13,2.2,Abacaxi,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACAXI HAVAÍ,10 FRUTOS,UN,6.0,6.57,7.14,1.8,Abacaxi,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACAXI HAVAÍ,12 FRUTOS,UN,4.0,4.57,5.14,1.4,Abacaxi,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACAXI PÉROLA,08 FRUTOS,UN,7.56,8.06,8.56,1.8,Abacaxi,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACAXI PÉROLA,10 FRUTOS,UN,5.56,6.05,6.55,1.4,Abacaxi,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ABACAXI PÉROLA,12 FRUTOS,UN,3.65,4.12,4.55,1.0,Abacaxi,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ACEROLA,-,KG,16.19,18.37,20.42,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,AMEIXA FORTUNE,CALIBRE 2,KG,6.25,6.98,7.66,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,AMEIXA FORTUNE,CALIBRE 3,KG,8.24,8.91,9.57,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,AMEIXA FORTUNE,CALIBRE 4,KG,10.42,10.9,11.24,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,AMEIXA IMP.,48 A 56 FRUTOS,KG,10.0,11.11,12.22,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,AMEIXA RUBI MEL,CALIBRE 2,KG,3.57,4.08,4.42,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,AMEIXA RUBI MEL,CALIBRE 3,KG,5.16,5.69,6.08,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,AMEIXA RUBI MEL,CALIBRE 4,KG,6.13,6.63,7.02,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,AMORA,-,KG,47.7,51.79,55.42,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ATEMOIA,05 A 08 FRUTOS,KG,11.5,12.5,13.16,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ATEMOIA,09 A 12 FRUTOS,KG,10.13,10.53,10.9,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ATEMOIA,13 A 18 FRUTOS,KG,8.47,8.79,9.13,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA MAÇÃ,PRIMEIRA,KG,8.0,8.33,8.67,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA MAÇÃ,SEGUNDA,KG,7.33,7.67,8.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA NANICA,PRIMEIRA,KG,2.96,3.19,3.41,1.0,Banana,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA NANICA,SEGUNDA,KG,2.44,2.66,2.88,1.0,Banana,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA PRATA MG,PRIMEIRA,KG,5.6,5.9,6.1,1.0,Banana,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA PRATA MG,SEGUNDA,KG,5.0,5.35,5.6,1.0,Banana,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA PRATA SP,PRIMEIRA,KG,3.5,3.75,4.0,1.0,Banana,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA PRATA SP,SEGUNDA,KG,3.0,3.25,3.5,1.0,Banana,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA TERRA,PRIMEIRA,KG,5.42,5.85,6.27,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,BANANA TERRA,SEGUNDA,KG,4.49,4.67,4.81,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,CACAU,-,KG,5.0,5.83,6.67,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,CAJU,03 A 04 FRUTOS,KG,22.79,25.07,27.57,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,CAJU,05 A 06 FRUTOS,KG,16.31,19.36,22.4,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,CAQUI IMP.,-,KG,17.5,18.75,20.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,CARAMBOLA,-,KG,10.14,11.03,11.94,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,CASTANHA PORTUGUESA NACIONAL,-,KG,47.68,53.06,58.38,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,CEREJA IMP.,A,KG,34.55,42.01,48.39,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,COCO VERDE,-,UN,2.92,3.29,3.61,2.5,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,CUPUAÇU,-,KG,10.0,11.0,12.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,EMBU,-,KG,10.0,20.0,22.5,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,FIGO,08 FRUTOS,KG,32.39,36.08,39.15,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,FIGO,10 FRUTOS,KG,22.87,26.41,29.45,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,GOIABA BRANCA,09 A 12 FRUTOS,KG,6.33,6.5,6.67,1.0,Goiaba,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,GOIABA BRANCA,15 FRUTOS,KG,5.05,5.52,5.83,1.0,Goiaba,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,GOIABA BRANCA,18 FRUTOS,KG,4.31,4.52,4.7,1.0,Goiaba,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,GOIABA VERMELHA,09 A 12 FRUTOS,KG,7.01,7.4,7.72,1.0,Goiaba,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,GOIABA VERMELHA,15 FRUTOS,KG,6.28,6.53,6.78,1.0,Goiaba,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,GOIABA VERMELHA,18 FRUTOS,KG,5.42,5.66,5.91,1.0,Goiaba,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,GRAPE-FRUIT IMP.,-,KG,6.0,6.67,7.33,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,GRAVIOLA,-,KG,7.14,8.57,10.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,JABUTICABA,CXT 1 KG,KG,21.26,23.09,24.51,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,JACA,-,KG,3.4,3.81,4.21,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,KIWI GOLD IMP.,44 A 48 FRUTOS,KG,47.02,49.01,51.02,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA BAIA IMP.,-,KG,6.18,6.7,7.2,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA LIMA,09 A 12 DZ,KG,3.42,3.65,3.88,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA LIMA,13 A 15 DZ,KG,2.76,3.0,3.23,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA LIMA,16 A 21 DZ,KG,2.14,2.34,2.51,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA PERA,09 A 12 DZ,KG,2.07,2.24,2.41,1.0,Laranja,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA PERA,13 A 15 DZ,KG,1.7,1.85,1.97,1.0,Laranja,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA PERA,16 A 21 DZ,KG,1.31,1.44,1.57,1.0,Laranja,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA SELETA,11 A 12 DZ,KG,3.5,3.75,4.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA SELETA,13 A 15 DZ,KG,2.5,2.75,3.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA SELETA,16 A 21 DZ,KG,1.5,1.75,2.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA VALÊNCIA,A (10/13 DZ),KG,1.92,2.1,2.27,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA VALÊNCIA,B (14/15 DZ),KG,1.32,1.5,1.65,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA VALÊNCIA,C (18/21 DZ),KG,0.85,1.0,1.12,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LARANJA VALÊNCIA IMP.,-,KG,4.85,5.51,6.18,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LICHIA,CUMBUCA,KG,27.68,30.3,33.05,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LIMA-DA-PÉRSIA,A (09/10 DZ),KG,3.26,3.63,4.01,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LIMA-DA-PÉRSIA,B (13/15 DZ),KG,2.48,2.84,3.15,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LIMA-DA-PÉRSIA,C (18/24 DZ),KG,1.86,2.15,2.36,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LIMÃO ROSA,-,KG,2.86,3.57,4.29,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LIMÃO SICILIANO,-,KG,5.33,6.0,6.67,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LIMÃO TAITI,15 A 18 DZ,KG,3.74,4.05,4.34,1.0,Limão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LIMÃO TAITI,21 A 27 DZ,KG,2.72,3.03,3.33,1.0,Limão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,LIMÃO TAITI,ACIMA DE 31 DZ,KG,1.85,2.09,2.32,1.0,Limão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ FUJI,110 A 135 FRUTOS,KG,7.89,8.12,8.35,1.0,Maçã,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ FUJI,150 A 180 FRUTOS,KG,7.24,7.47,7.69,1.0,Maçã,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ FUJI,80 A 100 FRUTOS,KG,8.44,8.69,8.93,1.0,Maçã,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ FUJI IMP.,120 A 150 FRUTOS,KG,8.89,9.17,9.44,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ FUJI IMP.,80 A 110 FRUTOS,KG,10.0,10.28,10.56,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ GALA,110 A 135 FRUTOS,KG,6.6,6.74,6.88,1.0,Maçã,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ GALA,150 A 180 FRUTOS,KG,6.0,6.15,6.29,1.0,Maçã,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ GALA,80 A 100 FRUTOS,KG,7.11,7.29,7.46,1.0,Maçã,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ GALA IMP.,120 A 150 FRUTOS,KG,6.89,7.17,7.45,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ GALA IMP.,80 A 110 FRUTOS,KG,7.89,8.17,8.44,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ GRANNY SMITH IMP.,120 A 150 FRUTOS,KG,8.75,8.96,9.14,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ GRANNY SMITH IMP.,80 A 110 FRUTOS,KG,9.58,9.86,10.13,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ PINK LADY IMP.,-,KG,7.22,7.78,8.33,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ RED IMP.,120 A 150 FRUTOS,KG,8.61,8.89,9.17,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ RED IMP.,80 A 110 FRUTOS,KG,9.44,9.72,10.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ RED IMP. ARGENTINA,120 A 150 FRUTOS,KG,12.48,12.75,12.98,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ RED IMP. ARGENTINA,80 A 110 FRUTOS,KG,13.55,13.85,14.14,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ RED IMP. ITÁLIA,120 A 150 FRUTOS,KG,9.17,9.44,10.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAÇÃ RED IMP. ITÁLIA,80 A 110 FRUTOS,KG,10.0,10.28,10.56,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAMÃO FORMOSA,05 A 09 FRUTOS,KG,5.82,6.23,6.62,1.0,Mamão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAMÃO FORMOSA,10 A 16 FRUTOS,KG,4.34,4.68,5.01,1.0,Mamão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAMÃO HAVAÍ,12 FRUTOS,KG,5.35,5.84,6.25,1.0,Mamão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAMÃO HAVAÍ,15 A 18 FRUTOS,KG,6.61,7.04,7.51,1.0,Mamão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAMÃO HAVAÍ,21 FRUTOS,KG,3.93,4.34,4.7,1.0,Mamão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MAMÃO HAVAÍ,24/28 FRUTOS,KG,3.12,3.38,3.68,1.0,Mamão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA BOURBON,-,KG,5.88,6.47,7.65,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA HADEM,08 A 10 FRUTOS,KG,6.33,6.5,6.67,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA HADEM,12 FRUTOS,KG,5.83,6.0,6.17,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA HADEM,13 A 15 FRUTOS,KG,5.0,5.17,5.33,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA PALMER,08 A 10 FRUTOS,KG,5.22,5.4,5.56,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA PALMER,12 FRUTOS,KG,4.72,4.86,5.01,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA PALMER,13 A 15 FRUTOS,KG,4.31,4.46,4.62,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA PALMER,18 FRUTOS,KG,3.81,3.97,4.12,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA ROSA,A,KG,5.88,6.47,7.06,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA TOMMY ATCKINS,08 A 10 FRUTOS,KG,5.95,6.19,6.43,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA TOMMY ATCKINS,12 FRUTOS,KG,5.4,5.62,5.87,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA TOMMY ATCKINS,13 A 15 FRUTOS,KG,4.86,5.09,5.33,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGA TOMMY ATCKINS,18 FRUTOS,KG,4.3,4.54,4.78,1.0,Manga,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MANGOSTIM,-,KG,37.5,40.0,41.67,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MARACUJÁ AZEDO,3A,KG,17.67,18.3,18.88,1.0,Maracujá,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MARACUJÁ AZEDO,4A,KG,19.01,19.58,20.17,1.0,Maracujá,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MARACUJÁ AZEDO,SUPER,KG,20.21,20.73,21.24,1.0,Maracujá,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MARACUJÁ DOCE,04 A 06 FRUTOS,KG,11.49,12.37,13.1,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MARACUJÁ DOCE,07 A 09 FRUTOS,KG,9.3,9.88,10.48,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MARACUJÁ DOCE,10 A 15 FRUTOS,KG,7.35,7.94,8.53,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELANCIA,GRAÚDA (MAIOR QUE 10 KG),KG,2.52,2.7,2.82,1.0,Melancia,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELANCIA,MÉDIA ( DE 7 A 10 KG),KG,2.07,2.29,2.36,1.0,Melancia,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELANCIA,MIÚDA (MENOR QUE 7 KG),KG,1.63,1.78,1.91,1.0,Melancia,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELANCIA BABY,-,KG,4.37,4.8,5.18,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO AMARELO,05 A 07 FRUTOS,KG,4.32,4.48,4.62,1.0,Melão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO AMARELO,08 A 09 FRUTOS,KG,3.94,4.09,4.23,1.0,Melão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO AMARELO,10 A 12 FRUTOS,KG,3.58,3.7,3.84,1.0,Melão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO AMARELO,ACIMA DE 13 FRUTOS,KG,3.25,3.39,3.53,1.0,Melão,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO GÁLIA,-,KG,4.17,4.58,5.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO ORANGE,03 A 04 FRUTOS,KG,8.62,8.95,9.28,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO ORANGE,05 A 06 FRUTOS,KG,7.78,8.12,8.45,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO ORANGE,07 A 08 FRUTOS,KG,6.95,7.28,7.62,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO PELE DE SAPO,06 A 08 FRUTOS,KG,4.61,4.78,4.91,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO PELE DE SAPO,08 A 09 FRUTOS,KG,4.26,4.38,4.51,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MELÃO PELE DE SAPO,10 A 12 FRUTOS,KG,3.92,4.04,4.16,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MIRTILO,-,KG,43.33,46.67,50.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MIRTILO IMP.,-,KG,59.25,62.96,66.66,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MORANGO CAMINO REAL,4 CUMB/2 CAM,KG,34.13,37.29,39.58,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,MORANGO COMUM,4 CUMB/2 CAM,KG,30.88,34.39,38.12,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,NECTARINA,2A POR CALIBRE,KG,4.17,5.0,5.83,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,NECTARINA,3A POR CALIBRE,KG,5.83,6.67,7.5,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,NECTARINA,4A POR CALIBRE,KG,7.5,8.33,9.17,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,NOZES IMP.,-,KG,31.35,37.45,44.78,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA DANJOU IMP.,120 - 150 FRUTOS,KG,8.17,8.38,8.59,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA DANJOU IMP.,80 - 110 FRUTOS,KG,9.0,9.24,9.48,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA ERCOLINI IMP.,-,KG,12.0,13.0,14.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA FORELLI IMP.,-,KG,10.87,11.43,12.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA PACKHAMS TRIUMPH IMP.,120 - 150 FRUTOS,KG,7.38,7.6,7.8,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA PACKHAMS TRIUMPH IMP.,80 - 110 FRUTOS,KG,8.08,8.32,8.55,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA ROCHA IMP.,50 A 60 FRUTOS,KG,14.6,15.09,15.59,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA ROCHA IMP.,A GRANEL,KG,10.0,10.5,11.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA WILLIAMS IMP.,120 - 150 FRUTOS,KG,15.56,16.11,16.67,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PERA WILLIAMS IMP.,80 - 110 FRUTOS,KG,16.67,17.22,17.78,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PÊSSEGO FASCÍNIO,CALIBRE 2,KG,5.73,6.56,7.4,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PÊSSEGO FASCÍNIO,CALIBRE 3,KG,7.56,8.32,9.06,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PÊSSEGO FASCÍNIO,CALIBRE 4,KG,9.16,9.94,10.73,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PÊSSEGO IMP.,48 A 56 FRUTOS,KG,10.72,11.85,12.97,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PHYSALIS IMP. COLÔMBIA,-,KG,96.75,108.11,119.31,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PINHA,07 A 09 FRUTOS,KG,12.43,13.32,14.15,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PINHA,10 A 12 FRUTOS,KG,9.73,10.51,11.28,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PINHA,13 A 15 FRUTOS,KG,6.8,7.58,8.36,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PITAIA,-,KG,20.66,24.01,27.34,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,PITAIA IMP. COLÔMBIA,-,KG,51.11,56.11,61.11,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ROMÃ,-,KG,14.08,16.95,19.83,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,ROMÃ IMP.,-,KG,19.54,21.76,23.99,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,SERIGUELA,-,KG,12.66,14.21,15.4,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TÂMARA IMP. ISRAEL,-,KG,50.0,51.0,52.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TAMARINDO,-,KG,20.65,22.46,24.86,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TANGERINA DECOPOM,07 A 08 FRUTOS,KG,15.48,16.67,17.83,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TANGERINA DECOPOM,09 A 10 FRUTOS,KG,13.04,14.16,15.29,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TANGERINA DECOPOM,11 A 12 FRUTOS,KG,10.38,11.58,12.74,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TANGERINA MURCOTE,03 A 04 DZ,KG,4.31,4.74,5.17,1.0,Tangerina,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TANGERINA MURCOTE,05 A 06 DZ,KG,3.35,3.77,4.21,1.0,Tangerina,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TANGERINA MURCOTE,08 A 10 DZ,KG,2.41,2.73,3.09,1.0,Tangerina,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,TANGERINA NACIONAL,-,KG,5.56,6.11,6.67,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA ARRA 15,-,KG,16.92,18.61,20.05,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA ARRA CHERRY CRUSH,-,KG,17.82,19.83,21.83,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA BENITAKA,A,KG,17.01,18.0,18.92,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA BENITAKA,B,KG,14.66,15.51,16.37,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA CLARA SEM SEMENTE,A,KG,16.7,17.7,18.71,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA CLARA SEM SEMENTE,B,KG,13.35,14.35,15.36,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA CRIMSON,A,KG,16.0,16.76,17.38,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA CRIMSON,B,KG,13.75,14.26,14.75,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA ISIS,-,KG,12.29,13.61,14.92,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA ITÁLIA,A,KG,16.07,17.09,18.06,1.0,Uva,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA ITÁLIA,B,KG,13.75,14.88,16.0,1.0,Uva,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA NIÁGARA,A,KG,14.44,15.4,16.26,1.0,Uva,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA NIÁGARA,B,KG,12.32,13.08,13.87,1.0,Uva,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA PASSA IMP.,-,KG,17.94,19.36,20.76,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA PRETA COM SEMENTE,-,KG,14.0,16.0,18.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA PRETA SEM SEMENTE,-,KG,17.27,18.27,19.26,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA RED GLOBE IMP.,A,KG,20.0,20.77,21.52,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA RED GLOBE IMP.,B,KG,17.99,18.75,20.0,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA THOMPSON,A,KG,18.09,18.8,19.35,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA THOMPSON,B,KG,14.58,15.18,15.63,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA VERMELHA SEM SEMENTE,-,KG,17.15,19.0,20.53,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA VITÓRIA,A,KG,16.5,17.4,18.25,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
+2026-12-28,FRUTAS,UVA VITÓRIA,B,KG,13.65,14.44,15.24,1.0,,CEAGESP — Boletim do Entreposto da Capital,oficial
