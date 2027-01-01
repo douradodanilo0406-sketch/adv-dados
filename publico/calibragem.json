@@ -1,5 +1,5 @@
 {
- "gerado_em": "30/12/2026 21:05",
+ "gerado_em": "01/01/2027 17:59",
  "itens": [
   {
    "id": "laranja",
@@ -50,7 +50,7 @@
     "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "No CEAGESP e fora do mapeamento (de propósito ou não): LARANJA BAIA, LARANJA LIMA, LARANJA SELETA, LARANJA VALÊNCIA"
    ],
-   "app_mes_atual": "barato · Costuma subir 61% até jan · Em entressafra",
+   "app_mes_atual": "caro · Preço costuma ficar estável nos próximos meses · Em entressafra",
    "status": "ok"
   },
   {
@@ -102,7 +102,7 @@
     "Preço repetido o mês inteiro em mar (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): LIMÃO ROSA, LIMÃO SICILIANO"
    ],
-   "app_mes_atual": "barato · Costuma cair 13% até mar (baixa confiança: preço repetido pela Conab)",
+   "app_mes_atual": "barato · Preço costuma ficar estável nos próximos meses · Em safra",
    "status": "atenção"
   },
   {
@@ -155,7 +155,7 @@
     "Preço repetido o mês inteiro em jun (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): BANANA MAÇÃ, BANANA OURO VERDE, BANANA TERRA"
    ],
-   "app_mes_atual": "normal · Preço costuma ficar estável nos próximos meses",
+   "app_mes_atual": "normal · Preço costuma ficar estável nos próximos meses · Em safra",
    "status": "ok"
   },
   {
@@ -169,8 +169,8 @@
     },
     {
      "nome": "CEAGESP: produto encontrado no boletim",
-     "ok": true,
-     "detalhe": "fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-12-30)"
+     "ok": false,
+     "detalhe": "0 produto(s) no histórico; 0 linha(s) no último boletim (2026-12-30)"
     },
     {
      "nome": "IBGE/PAM: produção encontrada",
@@ -186,8 +186,8 @@
    "notas": [
     "A Conab não cota este item: sem comparação entre praças, só CEAGESP."
    ],
-   "app_mes_atual": "Sem cotação diária na CEASA-RJ · Em entressafra",
-   "status": "ok"
+   "app_mes_atual": "Sem cotação diária na CEASA-RJ · Em safra",
+   "status": "atenção"
   },
   {
    "id": "manga",
@@ -235,7 +235,7 @@
     }
    ],
    "notas": [],
-   "app_mes_atual": "barato · Costuma subir 79% até mar · Em safra",
+   "app_mes_atual": "barato · Costuma subir 83% até mar · Em safra",
    "status": "ok"
   },
   {
@@ -288,7 +288,7 @@
     "Preço repetido o mês inteiro em jun, nov, dez (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): UVA ARRA 15, UVA ARRA CHERRY CRUSH, UVA BENITAKA, UVA BRASIL, UVA CLARA SEM SEMENTE, UVA CRIMSON, UVA ISIS, UVA MELODIA, UVA MOSCATO, UVA NACIONAL, UVA PRETA COM SEMENTE, UVA PRETA SEM SEMENTE, UVA RED GLOBE, UVA THOMPSON, UVA VERMELHA SEM SEMENTE, UVA VITÓRIA"
    ],
-   "app_mes_atual": "normal · Costuma subir 14% até jan (baixa confiança: preço repetido pela Conab) · Em entressafra",
+   "app_mes_atual": "caro · Preço costuma ficar estável nos próximos meses · Em safra",
    "status": "ok"
   },
   {
@@ -340,7 +340,7 @@
     "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "No CEAGESP e fora do mapeamento (de propósito ou não): MELÃO GÁLIA, MELÃO ORANGE, MELÃO PELE DE SAPO, MELÃO POLPA BRANCA \"MATISSE\""
    ],
-   "app_mes_atual": "barato · Costuma subir 37% até mar",
+   "app_mes_atual": "normal · Costuma subir 15% até mar",
    "status": "atenção"
   },
   {
@@ -391,7 +391,7 @@
    "notas": [
     "Conab RJ: preço quase parado na Conab nos últimos 28 dias"
    ],
-   "app_mes_atual": "barato · Costuma subir 78% até jan · Em safra",
+   "app_mes_atual": "caro · Costuma cair 14% até abr · Entressafra começa em fev",
    "status": "ok"
   },
   {
@@ -440,7 +440,7 @@
     }
    ],
    "notas": [],
-   "app_mes_atual": "normal · Costuma subir 22% até mar",
+   "app_mes_atual": "barato · Costuma subir 62% até mar",
    "status": "atenção"
   },
   {
@@ -546,7 +546,7 @@
     "Preço repetido o mês inteiro em jan, fev, jun, nov, dez (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): TANGERINA DECOPOM, TANGERINA NACIONAL, TANGERINA OLE"
    ],
-   "app_mes_atual": "normal · Preço costuma ficar estável nos próximos meses (baixa confiança: preço repetido pela Conab) · Em entressafra",
+   "app_mes_atual": "normal · Costuma subir 12% até abr (baixa confiança: preço repetido pela Conab) · Em entressafra",
    "status": "atenção"
   },
   {
@@ -598,7 +598,7 @@
     "Conab Campinas: preço quase parado na Conab nos últimos 28 dias",
     "Preço repetido o mês inteiro em jun (baixa confiança nesses meses)"
    ],
-   "app_mes_atual": "normal · Costuma cair 13% até mar",
+   "app_mes_atual": "normal · Preço costuma ficar estável nos próximos meses · Em safra",
    "status": "atenção"
   },
   {
@@ -644,7 +644,7 @@
    "notas": [
     "No CEAGESP e fora do mapeamento (de propósito ou não): MARACUJÁ DOCE"
    ],
-   "app_mes_atual": "caro · Costuma cair 28% até mar",
+   "app_mes_atual": "normal · Costuma cair 16% até mar",
    "status": "atenção"
   },
   {
@@ -690,7 +690,7 @@
    "notas": [
     "No CEAGESP e fora do mapeamento (de propósito ou não): ABACATE AVOCADO/HASS/FUERTE"
    ],
-   "app_mes_atual": "muito caro · Costuma cair 51% até fev",
+   "app_mes_atual": "barato · Preço costuma ficar estável nos próximos meses",
    "status": "atenção"
   },
   {
@@ -743,7 +743,7 @@
     "Preço repetido o mês inteiro em nov, dez (baixa confiança nesses meses)",
     "No CEAGESP e fora do mapeamento (de propósito ou não): MELANCIA BABY"
    ],
-   "app_mes_atual": "barato · Costuma subir 47% até fev (baixa confiança: preço repetido pela Conab)",
+   "app_mes_atual": "barato · Costuma subir 48% até fev",
    "status": "atenção"
   }
  ]

@@ -1,24 +1,24 @@
-# Calibragem do robô — 7 de 15 itens sem pendência
+# Calibragem do robô — 6 de 15 itens sem pendência
 
-Gerado em 30/12/2026 21:05. Catálogo: `config/itens.json` (15 itens ativos). Este arquivo é refeito a cada coleta.
+Gerado em 01/01/2027 17:59. Catálogo: `config/itens.json` (15 itens ativos). Este arquivo é refeito a cada coleta.
 
 | Item | Status | O que o app mostra neste mês |
 | :--- | :---: | :--- |
-| Laranja | ok | barato · Costuma subir 61% até jan · Em entressafra |
-| Limão | **atenção** | barato · Costuma cair 13% até mar (baixa confiança: preço repetido pela Conab) |
-| Banana | ok | normal · Preço costuma ficar estável nos próximos meses |
-| Caqui | ok | Sem cotação diária na CEASA-RJ · Em entressafra |
-| Manga | ok | barato · Costuma subir 79% até mar · Em safra |
-| Uva | ok | normal · Costuma subir 14% até jan (baixa confiança: preço repetido pela Conab) · Em entressafra |
-| Melão | **atenção** | barato · Costuma subir 37% até mar |
-| Abacaxi | ok | barato · Costuma subir 78% até jan · Em safra |
-| Mamão | **atenção** | normal · Costuma subir 22% até mar |
+| Laranja | ok | caro · Preço costuma ficar estável nos próximos meses · Em entressafra |
+| Limão | **atenção** | barato · Preço costuma ficar estável nos próximos meses · Em safra |
+| Banana | ok | normal · Preço costuma ficar estável nos próximos meses · Em safra |
+| Caqui | **atenção** | Sem cotação diária na CEASA-RJ · Em safra |
+| Manga | ok | barato · Costuma subir 83% até mar · Em safra |
+| Uva | ok | caro · Preço costuma ficar estável nos próximos meses · Em safra |
+| Melão | **atenção** | normal · Costuma subir 15% até mar |
+| Abacaxi | ok | caro · Costuma cair 14% até abr · Entressafra começa em fev |
+| Mamão | **atenção** | barato · Costuma subir 62% até mar |
 | Maçã | ok | normal · Preço costuma ficar estável nos próximos meses · Em entressafra |
-| Tangerina | **atenção** | normal · Preço costuma ficar estável nos próximos meses (baixa confiança: preço repetido pela Conab) · Em entressafra |
-| Goiaba | **atenção** | normal · Costuma cair 13% até mar |
-| Maracujá | **atenção** | caro · Costuma cair 28% até mar |
-| Abacate | **atenção** | muito caro · Costuma cair 51% até fev |
-| Melancia | **atenção** | barato · Costuma subir 47% até fev (baixa confiança: preço repetido pela Conab) |
+| Tangerina | **atenção** | normal · Costuma subir 12% até abr (baixa confiança: preço repetido pela Conab) · Em entressafra |
+| Goiaba | **atenção** | normal · Preço costuma ficar estável nos próximos meses · Em safra |
+| Maracujá | **atenção** | normal · Costuma cair 16% até mar |
+| Abacate | **atenção** | barato · Preço costuma ficar estável nos próximos meses |
+| Melancia | **atenção** | barato · Costuma subir 48% até fev |
 
 ## Laranja — ok
 
@@ -60,10 +60,10 @@ Gerado em 30/12/2026 21:05. Catálogo: `config/itens.json` (15 itens ativos). Es
 - Nota: Preço repetido o mês inteiro em jun (baixa confiança nesses meses)
 - Nota: No CEAGESP e fora do mapeamento (de propósito ou não): BANANA MAÇÃ, BANANA OURO VERDE, BANANA TERRA
 
-## Caqui — ok
+## Caqui — atenção
 
 - [x] Calendário de safra: Cepea/Conab: pico ['jan', 'fev', 'mar', 'abr', 'mai'], entressafra ['jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
-- [x] CEAGESP: produto encontrado no boletim: fora de época agora (entressafra): normal não aparecer. 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-12-30)
+- [ ] CEAGESP: produto encontrado no boletim: 0 produto(s) no histórico; 0 linha(s) no último boletim (2026-12-30)
 - [x] IBGE/PAM: produção encontrada: 164.625 t
 - [x] Comex Stat: exportação encontrada: 898 t no ano
 - Nota: A Conab não cota este item: sem comparação entre praças, só CEAGESP.
